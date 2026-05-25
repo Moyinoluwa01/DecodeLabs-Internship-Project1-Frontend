@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecodeLabs — Build the Future</title>
+  <meta name="description" content="A responsive frontend interface built for DecodeLabs Full Stack Internship Project 1." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ── HEADER / NAV ────────────────────────────────────── -->
+  <header>
+    <nav aria-label="Primary navigation">
+      <a href="#" class="nav__logo" aria-label="DecodeLabs home">Decode<span>Labs</span></a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#content">Work</a></li>
+        <li><a href="#skills">Stack</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+      </ul>
+
+      <a href="#contact" class="nav__cta">Get Started</a>
+
+      <button class="nav__burger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNav" id="burgerBtn">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- mobile drawer -->
+    <div id="mobileNav" class="nav__drawer" role="dialog" aria-label="Mobile navigation">
+      <a href="#features" class="drawer-link">Features</a>
+      <a href="#content"  class="drawer-link">Work</a>
+      <a href="#skills"   class="drawer-link">Stack</a>
+      <a href="#roadmap"  class="drawer-link">Roadmap</a>
+      <a href="#contact"  class="drawer-link">Get Started</a>
+    </div>
+  </header>
+
+  <!-- ── MAIN ────────────────────────────────────────────── -->
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero section">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__badge">2026 Batch · DecodeLabs Internship</p>
+          <h1 class="hero__heading">
+            Build the<br><em>Future</em> of<br>the Web.
+          </h1>
+          <p class="hero__sub">
+            Master responsive frontend architecture with pure HTML, CSS, and JavaScript.
+            No frameworks — just fundamentals done right.
+          </p>
+          <div class="hero__actions">
+            <a href="#features" class="btn-primary">Explore the Project</a>
+            <a href="#roadmap"  class="btn-secondary">View Roadmap</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card">
+            <div class="hero__card-bar">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="code-line"><span class="cmt">&lt;!-- semantic HTML5 --&gt;</span></div>
+            <div class="code-line"><span class="tag">&lt;header</span> <span class="kw">role</span>=<span class="str">"banner"</span><span class="tag">&gt;</span></div>
+            <div class="code-line">&nbsp;&nbsp;<span class="tag">&lt;nav</span> <span class="kw">aria-label</span>=<span class="str">"primary"</span><span class="tag">&gt;</span></div>
+            <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;a</span> <span class="kw">href</span>=<span class="str">"#"</span><span class="tag">&gt;</span>Logo<span class="tag">&lt;/a&gt;</span></div>
+            <div class="code-line">&nbsp;&nbsp;<span class="tag">&lt;/nav&gt;</span></div>
+            <div class="code-line"><span class="tag">&lt;/header&gt;</span></div>
+            <div class="code-line"><span class="tag">&lt;main</span> <span class="kw">id</span>=<span class="str">"main"</span><span class="tag">&gt;</span></div>
+            <div class="code-line">&nbsp;&nbsp;<span class="cmt">/* mobile-first */</span></div>
+            <div class="code-line">&nbsp;&nbsp;<span class="kw">.grid</span> { display: <span class="str">grid</span>; }</div>
+            <div class="code-line">&nbsp;&nbsp;<span class="kw">@media</span>(<span class="str">min-width: 768px</span>){</div>
+            <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">.grid</span> { <span class="kw">columns</span>: <span class="str">2</span>; }</div>
+            <div class="code-line">&nbsp;&nbsp;}</div>
+            <div class="code-line"><span class="tag">&lt;/main&gt;</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" aria-label="Key statistics">
+      <div class="stats__grid">
+        <article class="stats__item">
+          <strong>3</strong>
+          <span>Core Technologies</span>
+        </article>
+        <article class="stats__item">
+          <strong>6</strong>
+          <span>Execution Steps</span>
+        </article>
+        <article class="stats__item">
+          <strong>100%</strong>
+          <span>Responsive</span>
+        </article>
+        <article class="stats__item">
+          <strong>WCAG</strong>
+          <span>AA Accessible</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features" aria-labelledby="features-title">
+      <div class="section__header reveal">
+        <p class="section__label">The Toolkit</p>
+        <h2 class="section__title" id="features-title">Three Raw Materials. One Powerful Interface.</h2>
+        <p class="section__desc">No frameworks allowed. Master the fundamentals first — then everything else makes sense.</p>
+      </div>
+
+      <div class="features__grid">
+        <article class="feature-card reveal">
+          <div class="feature-card__icon" aria-hidden="true">🏗️</div>
+          <h3 class="feature-card__title">HTML5 — The Infrastructure</h3>
+          <p class="feature-card__text">Semantic landmarks and structural meaning. Not just divs, but the right element for every job. The bedrock of accessibility and SEO.</p>
+        </article>
+        <article class="feature-card reveal" style="transition-delay:.1s">
+          <div class="feature-card__icon" aria-hidden="true">🎨</div>
+          <h3 class="feature-card__title">CSS3 — The Skin</h3>
+          <p class="feature-card__text">Responsive styling using Grid, Flexbox, and Container Queries. Mobile-first. Fluid typography with <code>clamp()</code>. Zero pixel locking.</p>
+        </article>
+        <article class="feature-card reveal" style="transition-delay:.2s">
+          <div class="feature-card__icon" aria-hidden="true">⚙️</div>
+          <h3 class="feature-card__title">JavaScript — The Logic</h3>
+          <p class="feature-card__text">Basic state management and interactive functionality. Event-driven UI with clean, readable vanilla JS. No jQuery, no React — pure power.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTENT GRID -->
+    <section class="content" id="content" aria-labelledby="content-title">
+      <div class="section__header reveal">
+        <p class="section__label">Our Work</p>
+        <h2 class="section__title" id="content-title">Pillars of the Project</h2>
+        <p class="section__desc">Three strategic pillars guide every decision in the build.</p>
+      </div>
+
+      <div class="content__inner">
+        <article class="content-card reveal">
+          <div class="content-card__img" aria-hidden="true">🗺️</div>
+          <div class="content-card__body">
+            <span class="content-card__tag">Pillar 1</span>
+            <h3 class="content-card__title">Strategy &amp; The Blueprint</h3>
+            <p class="content-card__desc">Empathy maps, low-fidelity wireframes, and the golden rule: if it doesn't work in grayscale, color won't save it.</p>
+            <a href="#roadmap" class="content-card__link">See roadmap →</a>
+          </div>
+        </article>
+        <article class="content-card reveal" style="transition-delay:.1s">
+          <div class="content-card__img" aria-hidden="true">🖌️</div>
+          <div class="content-card__body">
+            <span class="content-card__tag">Pillar 2</span>
+            <h3 class="content-card__title">Visual Design &amp; 2025 Aesthetics</h3>
+            <p class="content-card__desc">Mocha Mousse, Ethereal Blue, Moonlit Grey. Montserrat headlines. Warm, grounded aesthetics that shift from sterile tech.</p>
+            <a href="#skills" class="content-card__link">View stack →</a>
+          </div>
+        </article>
+        <article class="content-card reveal" style="transition-delay:.2s">
+          <div class="content-card__img" aria-hidden="true">🔧</div>
+          <div class="content-card__body">
+            <span class="content-card__tag">Pillar 3</span>
+            <h3 class="content-card__title">Implementation — The Framework</h3>
+            <p class="content-card__desc">CSS Grid for macro layouts. Flexbox for micro components. Mobile-first breakpoints at 768px and 1024px.</p>
+            <a href="#features" class="content-card__link">See toolkit →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS / STACK -->
+    <section class="skills" id="skills" aria-labelledby="skills-title">
+      <div class="section__header reveal">
+        <p class="section__label" style="color:var(--blue-lt)">Tech Stack</p>
+        <h2 class="section__title" id="skills-title">Proficiency Breakdown</h2>
+        <p class="section__desc">What every intern is expected to demonstrate at the end of Project 1.</p>
+      </div>
+
+      <div class="skills__grid">
+        <div class="skill-item reveal">
+          <div class="skill-item__header"><span>HTML5 Semantics</span><span>90%</span></div>
+          <div class="skill-item__bar"><div class="skill-item__fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-item reveal" style="transition-delay:.1s">
+          <div class="skill-item__header"><span>CSS Grid &amp; Flexbox</span><span>85%</span></div>
+          <div class="skill-item__bar"><div class="skill-item__fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-item reveal" style="transition-delay:.2s">
+          <div class="skill-item__header"><span>Responsive Design</span><span>88%</span></div>
+          <div class="skill-item__bar"><div class="skill-item__fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-item reveal" style="transition-delay:.3s">
+          <div class="skill-item__header"><span>Vanilla JavaScript</span><span>75%</span></div>
+          <div class="skill-item__bar"><div class="skill-item__fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-item reveal" style="transition-delay:.4s">
+          <div class="skill-item__header"><span>Accessibility (WCAG)</span><span>80%</span></div>
+          <div class="skill-item__bar"><div class="skill-item__fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item reveal" style="transition-delay:.5s">
+          <div class="skill-item__header"><span>UI/UX Principles</span><span>78%</span></div>
+          <div class="skill-item__bar"><div class="skill-item__fill" data-width="78"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="roadmap" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="section__header reveal">
+        <p class="section__label">Execution</p>
+        <h2 class="section__title" id="roadmap-title">The 6-Step Roadmap</h2>
+        <p class="section__desc">Every great interface follows a deliberate process from idea to launch.</p>
+      </div>
+
+      <ol class="roadmap__steps" aria-label="Execution roadmap">
+        <li class="step active reveal">
+          <div class="step__num" aria-hidden="true">1</div>
+          <div class="step__body">
+            <h3 class="step__title">Discovery</h3>
+            <p class="step__desc">Define "How Might We". Use Empathy Maps to uncover real user pain points. We do not guess — we research.</p>
+          </div>
+        </li>
+        <li class="step reveal" style="transition-delay:.1s">
+          <div class="step__num" aria-hidden="true">2</div>
+          <div class="step__body">
+            <h3 class="step__title">Wireframe</h3>
+            <p class="step__desc">Grayscale, mobile-first wireframes in Visily, Balsamiq, or pen &amp; paper. Focus on hierarchy and flow first.</p>
+          </div>
+        </li>
+        <li class="step reveal" style="transition-delay:.2s">
+          <div class="step__num" aria-hidden="true">3</div>
+          <div class="step__body">
+            <h3 class="step__title">Semantics</h3>
+            <p class="step__desc">Lay the HTML5 landmark elements. &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;footer&gt;. Build the skeleton before adding skin.</p>
+          </div>
+        </li>
+        <li class="step reveal" style="transition-delay:.3s">
+          <div class="step__num" aria-hidden="true">4</div>
+          <div class="step__body">
+            <h3 class="step__title">Style</h3>
+            <p class="step__desc">CSS Grid/Flexbox for layout. Apply the 2025 palette: Mocha Mousse, Ethereal Blue, Moonlit Grey. Fluid typography with clamp().</p>
+          </div>
+        </li>
+        <li class="step reveal" style="transition-delay:.4s">
+          <div class="step__num" aria-hidden="true">5</div>
+          <div class="step__body">
+            <h3 class="step__title">Logic</h3>
+            <p class="step__desc">Vanilla JavaScript for state and interactivity. Hamburger menus, modals, scroll behaviour — no libraries.</p>
+          </div>
+        </li>
+        <li class="step reveal" style="transition-delay:.5s">
+          <div class="step__num" aria-hidden="true">6</div>
+          <div class="step__body">
+            <h3 class="step__title">Audit</h3>
+            <p class="step__desc">Check LCP, CLS, and full accessibility compliance. Run Lighthouse. Hit WCAG AA. Ship only when it's right.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner" id="contact" aria-label="Call to action">
+      <div class="reveal">
+        <h2 class="cta-banner__title">You Are The Architect.</h2>
+        <p class="cta-banner__sub">Your code determines who has access to information and how the world experiences it. Open your IDE and begin.</p>
+        <button class="btn-white" id="ctaBtn">Open Your IDE →</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ───────────────────────────────────────────── -->
+  <footer>
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo" aria-label="DecodeLabs home">Decode<span style="color:var(--blue)">Labs</span></a>
+        <p>Building the next generation of full-stack developers through real-world project-based training.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Project links">
+        <h3 class="footer__col-title">Project</h3>
+        <ul role="list">
+          <li><a href="#features">The Toolkit</a></li>
+          <li><a href="#content">Pillars</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#skills">Tech Stack</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Resources links">
+        <h3 class="footer__col-title">Resources</h3>
+        <ul role="list">
+          <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a></li>
+          <li><a href="https://web.dev"               target="_blank" rel="noopener">web.dev</a></li>
+          <li><a href="https://www.w3.org/WAI/"       target="_blank" rel="noopener">WCAG Guidelines</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Contact links">
+        <h3 class="footer__col-title">Contact</h3>
+        <ul role="list">
+          <li><a href="mailto:decodelabs.tech@gmail.com">decodelabs.tech@gmail.com</a></li>
+          <li><a href="https://www.decodelabs.tech" target="_blank" rel="noopener">www.decodelabs.tech</a></li>
+          <li><a href="tel:+918933006408">+91 89330 06408</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 DecodeLabs · Project 1 · Full Stack Development Batch</p>
+      <p>Built with HTML5 · CSS3 · Vanilla JS · No Frameworks</p>
+    </div>
+  </footer>
+
+  <!-- ── SCROLL TO TOP ─────────────────────────────────────── -->
+  <button id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <!-- ── TOAST ─────────────────────────────────────────────── -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ── SCRIPT (loaded at bottom so DOM is ready) ─────────── -->
+  <script src="script.js"></script>
+</body>
+</html>
